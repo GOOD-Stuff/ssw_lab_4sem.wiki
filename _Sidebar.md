@@ -1,0 +1,4 @@
+- [Создание форка](https://www.youtube.com/watch?v=dQw4w9WgXcQ);
+- [Обновление форка](https://bit.ly/2QUZmFf);
+- <a href="https://github.com/GOOD-Stuff/ssw_lab_4sem/wiki/FAQ-%D0%9A%D0%BE%D0%BD%D1%84%D0%BB%D0%B8%D0%BA%D1%82%D1%8B#three">Конфликт при обновлении форка</a>
+- [**..etc..**]()
